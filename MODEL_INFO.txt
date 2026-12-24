@@ -1,0 +1,6 @@
+Recommended model:
+Qwen3-0.6B-GGUF / Q4_K_M
+Approx file size: 484,220,288 bytes (about 462 MiB)
+Official repository: https://huggingface.co/Qwen/Qwen3-0.6B-GGUF
+
+Do not download random re-uploads. Verify repository and file name before downloading.
